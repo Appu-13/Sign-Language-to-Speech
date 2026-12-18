@@ -149,18 +149,6 @@ Double-click `Sign Language.exe` or execute:
 **Project Guide:** Dr. Madhu Patil  
 Professor and HOD, Department of Computer Science & Design, BGSCET.
 
-## Credits and References
-
-This project is based on the original Sign Language to Speech repository.
-
-**Original Repository:**  
-https://github.com/VarunSugandhi/Sign_Language
-
-The original developer and contributors are acknowledged for their work.
-
-Dataset and reference sources are documented in the original project repository.
-
----
 
 **Academic Mini Project – 5th Semester**  
 Department of Computer Science & Design  
